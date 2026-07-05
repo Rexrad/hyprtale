@@ -1,0 +1,8 @@
+configuration {
+    modi: "drun,run,window,ssh";
+    display-drun: "Apps";
+    display-run: "Run";
+    display-window: "Windows";
+    display-ssh: "SSH";
+    show-icons: false;
+}
